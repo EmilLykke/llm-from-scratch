@@ -1,1 +1,3 @@
-# llm-from-scratch
+# Building an LLM from scratch with no AI
+
+Wish me luck...
