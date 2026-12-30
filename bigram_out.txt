@@ -1,0 +1,49 @@
+step 0: train loss 4.7305, val loss 4.7241
+step 300: train loss 4.3818, val loss 4.3896
+step 600: train loss 4.0801, val loss 4.0784
+step 900: train loss 3.8066, val loss 3.8117
+step 1200: train loss 3.5844, val loss 3.5850
+step 1500: train loss 3.3757, val loss 3.3829
+step 1800: train loss 3.2182, val loss 3.2218
+step 2100: train loss 3.0817, val loss 3.0810
+step 2400: train loss 2.9663, val loss 2.9739
+step 2700: train loss 2.8809, val loss 2.8800
+step 3000: train loss 2.7984, val loss 2.8055
+step 3300: train loss 2.7461, val loss 2.7386
+step 3600: train loss 2.6850, val loss 2.7032
+step 3900: train loss 2.6580, val loss 2.6647
+step 4200: train loss 2.6236, val loss 2.6301
+step 4500: train loss 2.5917, val loss 2.5941
+step 4800: train loss 2.5686, val loss 2.5781
+step 5100: train loss 2.5564, val loss 2.5685
+step 5400: train loss 2.5441, val loss 2.5564
+step 5700: train loss 2.5388, val loss 2.5335
+step 6000: train loss 2.5245, val loss 2.5162
+step 6300: train loss 2.5109, val loss 2.5217
+step 6600: train loss 2.5153, val loss 2.5184
+step 6900: train loss 2.4883, val loss 2.5153
+step 7200: train loss 2.4868, val loss 2.5040
+step 7500: train loss 2.4854, val loss 2.5070
+step 7800: train loss 2.4692, val loss 2.5052
+step 8100: train loss 2.4820, val loss 2.5033
+step 8400: train loss 2.4748, val loss 2.4957
+step 8700: train loss 2.4745, val loss 2.4875
+step 9000: train loss 2.4683, val loss 2.4910
+step 9300: train loss 2.4679, val loss 2.4901
+step 9600: train loss 2.4731, val loss 2.4909
+step 9900: train loss 2.4641, val loss 2.4836
+
+Wh. te t beche? no Bu IR:
+
+
+Sar tor, knfr hequs y' t wnin mant nscehesa thaspot nd
+
+IRES thewisssttene ftKIOLERAUS tiey hanentherve s anerat w.
+Ane s al ifre t, nd doororounond pugCO:
+gh ng t?
+DUTh, ICot-wh:
+The mealakemas f beveisus waclom,
+MESir, h tll f hou heate bane, wheshild'the inturntheiENorirowor ne re pr oras, h,
+Twin fl co ast pes!
+TOKIf, blde d serJ?'s, congryontermer CENAsqut INING thoon; auso sth he
+L: w hashik'd matrt all't onchas ssubue miryoderklfrgnd spity ok orofor w f avoufow
